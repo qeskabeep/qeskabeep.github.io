@@ -3,6 +3,11 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
+  root: 'app',
   base: './',
+  build: {
+    outDir: '../dist',
+    emptyOutDir: true,
+  },
   plugins: [react(), tailwindcss()],
 })
